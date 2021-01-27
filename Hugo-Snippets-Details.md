@@ -1,6 +1,3 @@
-# Hugo Snippets
-A minimal Hugo theme to publish short articles and code snippets. 
-
 ## Purpose
 The idea behind the theme is to use taxonomies and the corresponding taxonomy and list pages to build longer sections of posts of a similar kind in a modular way. For example, multiple code snippets of the same programming language will appear as a long post on the taxonomy page, separate by a line, instead of appearing as different posts (see image below).
 
