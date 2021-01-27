@@ -4,7 +4,7 @@ The idea behind the theme is to use taxonomies, and the corresponding taxonomy a
 ## Configuration
 The [configuration file](https://github.com/JensAdamczak/hugo-snippets/blob/example-site/config.yml) illustrates how to use the theme.
 
-`
+```
 taxonomies:
   article: articles
   link: links 
@@ -17,7 +17,7 @@ menu:
     - identifier: "archive"
       name: "Archive"
       url: "/archive/"
-`
+```
 
 To replicate the structure of the example site, only the taxonomies and menu need to be specified.
 
