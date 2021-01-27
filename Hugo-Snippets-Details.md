@@ -1,5 +1,12 @@
 ## Purpose
-The idea behind the theme is to use taxonomies, and the corresponding taxonomy and list pages, to build longer posts in a modular way. For example, multiple code snippets of the same programming language will appear as a long post on the taxonomy page, separate by a line, instead of appearing as different posts (see image below).
+The idea behind the theme is to use taxonomies, and the corresponding taxonomy and terms pages, to build longer posts in a modular way. For example, multiple code snippets of the same programming language will appear as a long post on the term page, separate by a line, instead of appearing as different posts (see image below).
+
+<p align="center">
+  <img width=162px
+src="https://github.com/JensAdamczak/hugo-snippets/blob/master/images/hugo_snippets_list_page.png"
+alt="Snippets Term Page" />
+</p>
+
 
 ## Configuration
 The [configuration file](https://github.com/JensAdamczak/hugo-snippets/blob/example-site/config.yml) illustrates how to use the theme.
